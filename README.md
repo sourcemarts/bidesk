@@ -1,8 +1,8 @@
 # bidesk
 
-**bidesk** is a desktop business-intelligence app for Windows. Connect your databases or import files, explore data with SQL, build charts and interactive dashboards, and present them as slide decks. Everything runs on your computer: your data stays on your device, in an encrypted local warehouse.
+**bidesk** is a desktop business-intelligence app for Windows (macOS preview). Connect your databases or import files, explore data with SQL, build charts and interactive dashboards, and present them as slide decks. Everything runs on your computer: your data stays on your device, in an encrypted local warehouse.
 
-> This repository only hosts **release files** (Windows installers and update metadata). The source code is not published here.
+> This repository only hosts **release files** (installers and update metadata), the terms of use and the security policy. The source code is not published here, and bidesk is not open-source software: see [LICENSE.md](LICENSE.md).
 
 ![bidesk chart builder with the notebook playground](gallery/chart-builder3.png)
 
@@ -10,16 +10,23 @@
 
 Get the latest version from **[Releases](https://github.com/sourcemarts/bidesk/releases/latest)**:
 
-- `bidesk_<version>_x64-setup.exe`: standard installer (recommended)
-- `bidesk_<version>_x64_en-US.msi`: MSI package for managed deployments
+| Your computer | File | Notes |
+| --- | --- | --- |
+| Windows 10/11 (64-bit) | `bidesk_<version>_x64-setup.exe` | **Recommended.** Standard installer, updates itself. |
+| Windows, managed by IT | `bidesk_<version>_x64_en-US.msi` | MSI package for deployment tools (Intune, GPO). |
+| Mac with Apple Silicon (M1 or newer) | `bidesk_<version>_aarch64.dmg` | **Preview**, see below. |
+
+The `.sig` files and `latest.json` are used by the built-in updater; you do not need to download them.
 
 Requirements: Windows 10 or 11 (64-bit) with Microsoft Edge WebView2 (installed automatically when missing). The installer is not Authenticode-signed yet, so Windows SmartScreen may warn you: choose **More info → Run anyway** after checking that the file came from this page. Installed apps update themselves from this repository; every update is verified with bidesk's signing key before it is installed.
+
+**macOS (preview).** The Apple Silicon build is an early preview and is less tested than the Windows version. It is not yet included in automatic updates: download new versions from Releases by hand. If macOS refuses to open the app, right-click it in Applications, choose **Open** and confirm. Intel Macs are not supported yet.
 
 ## What you can do
 
 - **Connect data**: PostgreSQL, MySQL, MariaDB, SQL Server, Oracle, MongoDB, Redis, Snowflake, SQLite/DuckDB files and many cloud presets (read-only); import CSV/Excel into an encrypted local warehouse; browse and import Kaggle datasets.
 - **Query with SQL Lab**: CodeMirror editor with autocomplete, run selection, formatting, history, saved queries and exports.
-- **Build charts**: Superset-style chart builder with saved, simple and custom SQL metrics, multiple dimensions, time ranges and 190+ ECharts templates, plus custom GeoJSON maps.
+- **Build charts**: chart builder with saved, simple and custom SQL metrics, multiple dimensions, time ranges and 190+ ECharts templates, plus custom GeoJSON maps.
 - **Design dashboards**: drag-and-drop layout, native filters, cross-filtering, markdown and export/import.
 - **Present**: 16:9 slide studio with live charts, transitions and presentation mode; export to PDF, PPTX or PNG.
 - **Analyse in notebooks**: local Python (Pyodide) and R (webR) notebooks with SQL cells, sending results straight to the chart builder.
@@ -46,6 +53,11 @@ bidesk includes a free trial. Subscriptions can be paid in the app with **PayPal
 | ![Template preview (Indonesian UI)](gallery/gallery-chats3.png)<br>**Template preview (Indonesian UI)**<br>The template preview dialog in Indonesian, showing data requirements, tags and other variants in the category. | ![Presentation decks](gallery/slide-present.png)<br>**Presentation decks**<br>Manage slide decks: open, rename, duplicate, delete, import from JSON or start a new deck. |
 | ![Slide studio](gallery/slide-present-editor.png)<br>**Slide studio**<br>Design 16:9 slides with text, shapes, images, tables and live bidesk charts, with a slide list and properties panel. | ![Slide transitions](gallery/slide-present-editor2.png)<br>**Slide transitions**<br>Format text and choose from 20 slide transitions (fade, slide, zoom, 3D, wipe) with a live preview. |
 | ![Presentation mode](gallery/slide-present-play.png)<br>**Presentation mode**<br>Present full screen with live charts and a toolbar for laser pointer, speaker notes, pen, highlighter and looping. |  |
+
+## Licence and security
+
+- bidesk is proprietary software; using it means you accept the **[Terms of Use](LICENSE.md)**.
+- Found a security problem? Please report it privately as described in **[SECURITY.md](SECURITY.md)**, not in a public issue.
 
 ## Documentation
 
