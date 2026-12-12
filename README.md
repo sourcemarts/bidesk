@@ -1,5 +1,20 @@
 # bidesk
 
+## Bahasa Indonesia
+
+**bidesk** adalah aplikasi business intelligence (BI) desktop untuk Windows (macOS masih dalam tahap preview). Hubungkan database atau impor file, analisis data dengan SQL, buat chart dan dashboard interaktif, lalu susun presentasi. Data diproses di komputer Anda dan disimpan dalam penyimpanan lokal terenkripsi.
+
+- **Sumber data:** PostgreSQL, MySQL, MariaDB, SQL Server, Oracle, MongoDB, Redis, Snowflake, SQLite/DuckDB, CSV, Excel, dan lainnya.
+- **Analisis dan visualisasi:** SQL Lab, chart builder dengan 190+ template, dashboard interaktif, serta notebook Python dan R.
+- **Presentasi:** susun slide dengan chart bidesk dan ekspor ke PDF, PPTX, atau PNG.
+- **Bahasa:** antarmuka tersedia dalam Bahasa Indonesia dan English.
+
+**[Unduh versi terbaru](https://github.com/sourcemarts/bidesk/releases/latest)** | **[Baca panduan](https://github.com/sourcemarts/bidesk-docs)**
+
+Repo ini hanya menyediakan installer, metadata pembaruan, ketentuan penggunaan, dan kebijakan keamanan. bidesk adalah perangkat lunak proprietary, bukan open source; lihat [LICENSE.md](LICENSE.md). Versi macOS untuk Apple Silicon masih berupa preview.
+
+## English
+
 **bidesk** is a desktop business-intelligence app for Windows (macOS preview). Connect your databases or import files, explore data with SQL, build charts and interactive dashboards, and present them as slide decks. Everything runs on your computer: your data stays on your device, in an encrypted local warehouse.
 
 > This repository only hosts **release files** (installers and update metadata), the terms of use and the security policy. The source code is not published here, and bidesk is not open-source software: see [LICENSE.md](LICENSE.md).
